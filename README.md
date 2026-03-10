@@ -1,3 +1,5 @@
+Este es un proyecto escolar, para que los alumnos aprendan a utilizar github, y además tengan acceso a los programas R del curso de Estadística Inferencial.
+
 Se incluyen 3 scripts en CRAN R que efectúan pruebas de hipótesis z
 
 Pr_Z_Bilat.R corre una prueba de hipótesis de dos colas, para probar si la media poblacional es igual o diferente de un valor dado, estimando un valor z a partir del promedio muestral y el tamaño de muestra, con el promedio y desviación estándar poblacional.
